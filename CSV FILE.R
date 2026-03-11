@@ -1,0 +1,5 @@
+df<-read.csv("Student data.csv")
+print(df)
+df<-read.csv("Student data.csv")
+print(ncol(df))
+print(nrow(df))
